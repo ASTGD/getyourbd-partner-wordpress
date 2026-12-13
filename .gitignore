@@ -1,0 +1,9 @@
+# macOS / Windows junk files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE files
+.idea/
+.vscode/
+*.swp
